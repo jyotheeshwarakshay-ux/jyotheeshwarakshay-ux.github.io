@@ -1,67 +1,156 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Jyotheeshwar Akshay Ravikumar — Portfolio</title>
-  <meta name="description" content="Pharm.D. candidate focused on quantitative systems pharmacology and pharmacometrics — mechanistic PK/PD, TMDD, and QSP modeling in R." />
-  <meta name="author" content="Jyotheeshwar Akshay Ravikumar" />
-
-  <meta property="og:type" content="website" />
-  <meta property="og:title" content="Jyotheeshwar Akshay Ravikumar — Portfolio" />
-  <meta property="og:description" content="Pharm.D. candidate focused on quantitative systems pharmacology and pharmacometrics — mechanistic PK/PD, TMDD, and QSP modeling in R." />
-
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
-
-  <link rel="stylesheet" href="styles.css" />
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jyotheeshwar Akshay Ravikumar — Pharmacometrics &amp; QSP</title>
+<meta name="description" content="Jyotheeshwar Akshay Ravikumar, Pharm.D. candidate (graduating Aug 2027). Target-mediated drug disposition, parameter identifiability, model-informed trial design.">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css?v=3">
 </head>
 <body>
-  <a class="skip-link" href="#main">Skip to content</a>
 
-  <header class="site-header">
-    <nav class="nav" id="nav" aria-label="Primary">
-      <a class="nav__brand" href="#hero">
-        <svg class="nav__logo" viewBox="0 0 48 48" aria-hidden="true" focusable="false">
-          <circle cx="24" cy="24" r="24" class="nav__logo-bg" />
-          <path d="M10 34 C 14 34 16 14 21 14 C 28 14 31 30 39 34" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" />
-        </svg>
-        <span class="nav__name" id="brandName"></span>
-      </a>
-      <button class="nav__toggle" id="navToggle" aria-expanded="false" aria-controls="navList">
-        <span class="sr-only">Toggle navigation menu</span>
-        <span class="nav__toggle-bar"></span>
-        <span class="nav__toggle-bar"></span>
-        <span class="nav__toggle-bar"></span>
-      </button>
-      <ul class="nav__list" id="navList"></ul>
-      <button class="theme-toggle" id="themeToggle" type="button" aria-pressed="false">
-        <span class="sr-only">Toggle dark mode</span>
-        <span aria-hidden="true">🌙</span>
-      </button>
-    </nav>
-  </header>
+<nav aria-label="On this page">
+  <div class="wrap">
+    <a class="brand" href="#top">Jyotheeshwar Akshay Ravikumar</a>
+    <a class="hide" href="#research">Research</a>
+    <a class="hide" href="#publications">Manuscripts</a>
+    <a class="hide" href="#projects">Projects</a>
+    <a class="hide" href="#contact">Contact</a>
+    <a class="pill" href="CV.pdf">CV (PDF)</a>
+  </div>
+</nav>
 
-  <main id="main">
-    <section id="hero" class="hero" aria-labelledby="hero-name"></section>
-    <section id="about" class="section"></section>
-    <section id="education" class="section"></section>
-    <section id="skills" class="section section--alt"></section>
-    <section id="projects" class="section"></section>
-    <section id="releases" class="section"></section>
-    <section id="certifications" class="section"></section>
-    <section id="research-interests" class="section"></section>
-    <section id="contact" class="section"></section>
-  </main>
+<main id="top">
 
-  <footer class="site-footer">
-    <p></p>
-  </footer>
+<header class="wrap">
+  <div>
+    <h1>Jyotheeshwar Akshay Ravikumar</h1>
+    <p class="role">Pharm.D. candidate (graduating Aug 2027) · Pharmacometrics &amp; Quantitative Systems Pharmacology</p>
+    <p class="themes">Target-mediated drug disposition · Parameter identifiability · Model-informed trial design</p>
+    <p class="contacts">
+      <a href="mailto:jyotheeshwarakshay@gmail.com">Email</a>
+      <a href="https://orcid.org/0009-0008-1481-4140">ORCID 0009-0008-1481-4140</a>
+      <a href="https://github.com/jyotheeshwarakshay-ux">GitHub</a>
+      <a href="https://linkedin.com/in/jyotheeshwar-akshay">LinkedIn</a>
+      <a href="CV.pdf">Download CV (PDF)</a>
+    </p>
+    <p class="seeking">Seeking a doctoral position in pharmacometrics/QSP starting late 2027.</p>
+  </div>
+  <img src="img/photo.jpg" alt="Jyotheeshwar Akshay Ravikumar" width="200" height="250">
+</header>
 
-  <button id="backToTop" class="back-to-top" type="button" aria-label="Back to top">↑</button>
+<section id="research" class="wrap">
+  <h2>Research focus</h2>
+  <p class="lede">I build and stress-test mechanistic pharmacokinetic models of monoclonal antibodies, with a focus on target-mediated drug disposition (TMDD). My current work asks when the parameters in these models can actually be estimated from clinical data, and which measurements and study designs would make them estimable. My main line of work follows one compound, denosumab, from a quasi-steady-state TMDD population model, through a whole-body PBPK model, to a RANKL–OPG bone-remodelling QSP model. I come to modelling from clinical pharmacy, through hospital rotations in General Medicine and inpatient pharmacovigilance.</p>
+</section>
 
-  <script src="content.js"></script>
-  <script src="script.js"></script>
+<section id="publications" class="wrap">
+  <h2>Publications &amp; manuscripts</h2>
+  <article class="paper">
+    <p class="status">Preprint (Research Square, not peer-reviewed) · Under review at <i>Journal of Pharmacokinetics and Pharmacodynamics</i></p>
+    <h3>Two estimation methods agree on fit but disagree up to tenfold on the binding constant: practical non-identifiability and its prediction consequences in a simulated denosumab-like quasi-steady-state target-mediated drug disposition model</h3>
+    <p><b>Jyotheeshwar Akshay Ravikumar</b>, Anbarasan B.</p>
+    <p>Preprint: <a href="https://doi.org/10.21203/rs.3.rs-11744808/v1">doi:10.21203/rs.3.rs-11744808/v1</a><br>
+    Code and results: Zenodo, <a href="https://doi.org/10.5281/zenodo.23761636">doi:10.5281/zenodo.23761636</a></p>
+  </article>
+  <article class="paper">
+    <p class="status">In preparation</p>
+    <p>Reducing a whole-body denosumab PBPK–TMDD model to its clinical QSS-TMDD form, then using optimal design (PopED) to find sampling designs, including target measurements, that make K<sub>ss</sub> estimable.</p>
+  </article>
+</section>
+
+<section id="projects" class="wrap">
+  <h2>Research projects</h2>
+  <div class="grid">
+    <article class="card">
+      <h3>1. K<sub>ss</sub> identifiability in a QSS-TMDD denosumab model</h3>
+      <dl>
+        <dt>Question</dt><dd>Can K<sub>ss</sub> be reliably estimated from typical clinical PK data?</dd>
+        <dt>Method</dt><dd>Population QSS-TMDD model, simulation–estimation with SAEM, profile likelihood.</dd>
+        <dt>Result</dt><dd>Estimation is fragile, and identifiability depends on the dataset and sample size. Source work for the submitted manuscript.</dd>
+        <dt>Tools</dt><dd>R, rxode2, nlmixr2</dd>
+      </dl>
+      <p class="links"><a href="https://github.com/jyotheeshwarakshay-ux/denosumab-tmdd-qss">denosumab-tmdd-qss ›</a> <span>Software: <a href="https://doi.org/10.5281/zenodo.23347032">doi:10.5281/zenodo.23347032</a></span></p>
+    </article>
+    <article class="card">
+      <h3>2. TMDD approximation comparison</h3>
+      <dl>
+        <dt>Question</dt><dd>When do the QSS and Michaelis–Menten approximations fail compared with full TMDD?</dd>
+        <dt>Method</dt><dd>Full TMDD, QSS and Michaelis–Menten models simulated at high and low dose.</dd>
+        <dt>Result</dt><dd>Shows how model misspecification arises when an approximation is used outside its valid range.</dd>
+        <dt>Tools</dt><dd>R, rxode2, nlmixr2</dd>
+      </dl>
+      <p class="links"><a href="https://github.com/jyotheeshwarakshay-ux/tmdd-approximations">tmdd-approximations ›</a> <span>Software: <a href="https://doi.org/10.5281/zenodo.23346923">doi:10.5281/zenodo.23346923</a></span></p>
+    </article>
+    <article class="card">
+      <h3>3. Whole-body antibody PBPK for denosumab</h3>
+      <dl>
+        <dt>Question</dt><dd>Does a rebuilt platform model reproduce published antibody distribution to bone?</dd>
+        <dt>Method</dt><dd>15-tissue platform model (Shah &amp; Betts architecture) in rxode2.</dd>
+        <dt>Result</dt><dd>Bone antibody biodistribution coefficient of 5.70% against a 7.27% benchmark, within the 2-fold accuracy band. The remaining gap is traced to FcRn kinetics.</dd>
+        <dt>Tools</dt><dd>R, rxode2</dd>
+      </dl>
+      <p class="links"><a href="https://github.com/jyotheeshwarakshay-ux/denosumab-mpbpk">denosumab-mpbpk ›</a> <span>Software: <a href="https://doi.org/10.5281/zenodo.23347217">doi:10.5281/zenodo.23347217</a></span></p>
+    </article>
+    <article class="card">
+      <h3>4. RANKL–OPG bone-remodelling QSP model</h3>
+      <p>Simulates the effect of denosumab on bone remodelling in a virtual population, driven by the denosumab PK model from the TMDD study.</p>
+      <dl><dt>Tools</dt><dd>R, rxode2</dd></dl>
+      <p class="links"><a href="https://github.com/jyotheeshwarakshay-ux/rankl-opg-qsp">rankl-opg-qsp ›</a> <span>Software: <a href="https://doi.org/10.5281/zenodo.23347131">doi:10.5281/zenodo.23347131</a></span></p>
+    </article>
+    <article class="card">
+      <h3>5. Nirsevimab mPBPK–QSSA-TMDD model for Indian infants</h3>
+      <p>Simulates weight-banded nirsevimab dosing in virtual Indian infants who grow along Indian Academy of Pediatrics growth charts.</p>
+      <dl><dt>Tools</dt><dd>R, Shiny</dd></dl>
+      <p class="links"><a href="https://github.com/jyotheeshwarakshay-ux/Nirsevimab-India-mPBPK">Nirsevimab-India-mPBPK ›</a> <span>Software: <a href="https://doi.org/10.5281/zenodo.23347537">doi:10.5281/zenodo.23347537</a></span></p>
+    </article>
+    <article class="card">
+      <h3>6. Theophylline population PK</h3>
+      <p>A K<sub>a</sub> identifiability problem diagnosed and fixed between v1 and v2.</p>
+      <dl><dt>Tools</dt><dd>R, nlmixr2</dd></dl>
+      <p class="links"><a href="https://github.com/jyotheeshwarakshay-ux/Theophylline-popPK">Theophylline-popPK ›</a> <span>Software: <a href="https://doi.org/10.5281/zenodo.23346705">doi:10.5281/zenodo.23346705</a></span></p>
+    </article>
+  </div>
+</section>
+
+<section id="skills" class="wrap">
+  <h2>Technical skills</h2>
+  <dl class="rows">
+    <dt>Modelling</dt><dd>NLME population PK, QSS/full TMDD, minimal and whole-body PBPK, QSP, simulation–estimation, profile likelihood, optimal design (PopED, in progress)</dd>
+    <dt>Software</dt><dd>R (rxode2, nlmixr2), Pumas/Julia (introductory), Git/GitHub</dd>
+    <dt>Estimation</dt><dd>SAEM, FOCEi</dd>
+  </dl>
+</section>
+
+<section id="training" class="wrap">
+  <h2>Education &amp; clinical training</h2>
+  <dl class="rows">
+    <dt>Pharm.D.</dt><dd>Sri Ramachandra Institute of Higher Education and Research, Chennai. Expected Aug 2027.</dd>
+    <dt>Clinical internship, 2026–27</dt><dd>General Medicine and other rotations; ADR documentation for restricted antibiotics.</dd>
+  </dl>
+</section>
+
+<section id="activity" class="wrap">
+  <h2>Professional activity</h2>
+  <p>Selected for Round 2, ICoP India 2027 Pharmacometrics Hackathon (SOPHAS)</p>
+</section>
+
+</main>
+
+<footer id="contact">
+  <div class="wrap">
+    <p class="name">Jyotheeshwar Akshay Ravikumar</p>
+    <p class="seeking">Seeking a doctoral position in pharmacometrics/QSP starting late 2027.</p>
+    <p class="contacts">
+      <a href="mailto:jyotheeshwarakshay@gmail.com">Email</a>
+      <a href="https://orcid.org/0009-0008-1481-4140">ORCID</a>
+      <a href="https://github.com/jyotheeshwarakshay-ux">GitHub</a>
+      <a href="https://linkedin.com/in/jyotheeshwar-akshay">LinkedIn</a>
+      <a href="CV.pdf">CV (PDF)</a>
+    </p>
+  </div>
+</footer>
+
 </body>
 </html>

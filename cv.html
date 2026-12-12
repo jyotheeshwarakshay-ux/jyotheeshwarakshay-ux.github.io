@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Jyotheeshwar Akshay Ravikumar — CV</title>
+<style>
+  @page { size: A4; margin: 15mm 16mm; }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { font: 10.2pt/1.45 -apple-system, 'Helvetica Neue', Arial, sans-serif; color: #1d1d1f; }
+  a { color: #0058b0; text-decoration: none; }
+  h1 { font-size: 20pt; letter-spacing: -.01em; }
+  header { border-bottom: 1.2px solid #1d1d1f; padding-bottom: 8px; }
+  header p { color: #424245; }
+  h2 { font-size: 9.5pt; text-transform: uppercase; letter-spacing: .08em; color: #0058b0; border-bottom: 1px solid #d2d2d7; padding-bottom: 2px; margin: 13px 0 6px; break-after: avoid; }
+  article { margin-bottom: 7px; break-inside: avoid; }
+  h3 { font-size: 10.2pt; }
+  sub { font-size: .72em; line-height: 0; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Jyotheeshwar Akshay Ravikumar</h1>
+  <p>Pharm.D. candidate (graduating Aug 2027) · Pharmacometrics &amp; Quantitative Systems Pharmacology</p>
+  <p>Target-mediated drug disposition · Parameter identifiability · Model-informed trial design</p>
+  <p><a href="mailto:jyotheeshwarakshay@gmail.com">jyotheeshwarakshay@gmail.com</a> · <a href="https://orcid.org/0009-0008-1481-4140">ORCID 0009-0008-1481-4140</a> · <a href="https://github.com/jyotheeshwarakshay-ux">github.com/jyotheeshwarakshay-ux</a> · <a href="https://linkedin.com/in/jyotheeshwar-akshay">linkedin.com/in/jyotheeshwar-akshay</a></p>
+  <p><b>Seeking a doctoral position in pharmacometrics/QSP starting late 2027.</b></p>
+</header>
+
+<h2>Research focus</h2>
+<p>I build and stress-test mechanistic pharmacokinetic models of monoclonal antibodies, with a focus on target-mediated drug disposition (TMDD). My current work asks when the parameters in these models can actually be estimated from clinical data, and which measurements and study designs would make them estimable. My main line of work follows one compound, denosumab, from a quasi-steady-state TMDD population model, through a whole-body PBPK model, to a RANKL–OPG bone-remodelling QSP model. I come to modelling from clinical pharmacy, through hospital rotations in General Medicine and inpatient pharmacovigilance.</p>
+
+<h2>Education &amp; clinical training</h2>
+<article><h3>Pharm.D., Sri Ramachandra Institute of Higher Education and Research, Chennai</h3><p>Expected Aug 2027.</p></article>
+<article><h3>Clinical internship, 2026–27</h3><p>General Medicine and other rotations; ADR documentation for restricted antibiotics.</p></article>
+
+<h2>Publications &amp; manuscripts</h2>
+<article><p><b>Jyotheeshwar Akshay Ravikumar</b>, Anbarasan B. Two estimation methods agree on fit but disagree up to tenfold on the binding constant: practical non-identifiability and its prediction consequences in a simulated denosumab-like quasi-steady-state target-mediated drug disposition model. Preprint (Research Square, not peer-reviewed) · Under review at <i>Journal of Pharmacokinetics and Pharmacodynamics</i>. Preprint: <a href="https://doi.org/10.21203/rs.3.rs-11744808/v1">doi:10.21203/rs.3.rs-11744808/v1</a>. Code and results: Zenodo, <a href="https://doi.org/10.5281/zenodo.23761636">doi:10.5281/zenodo.23761636</a></p></article>
+<article><p>In preparation: reducing a whole-body denosumab PBPK–TMDD model to its clinical QSS-TMDD form, then using optimal design (PopED) to find sampling designs, including target measurements, that make K<sub>ss</sub> estimable.</p></article>
+
+<h2>Research projects</h2>
+<article><h3>K<sub>ss</sub> identifiability in a QSS-TMDD denosumab model</h3><p>Population QSS-TMDD model, simulation–estimation with SAEM, profile likelihood. K<sub>ss</sub> estimation is fragile, and its identifiability depends on the dataset and sample size. R, rxode2, nlmixr2. <a href="https://github.com/jyotheeshwarakshay-ux/denosumab-tmdd-qss">denosumab-tmdd-qss</a> · <a href="https://doi.org/10.5281/zenodo.23347032">doi:10.5281/zenodo.23347032</a></p></article>
+<article><h3>TMDD approximation comparison</h3><p>Shows how model misspecification arises when the QSS or Michaelis–Menten approximation is used outside its valid range. <a href="https://github.com/jyotheeshwarakshay-ux/tmdd-approximations">tmdd-approximations</a> · <a href="https://doi.org/10.5281/zenodo.23346923">doi:10.5281/zenodo.23346923</a></p></article>
+<article><h3>Whole-body antibody PBPK for denosumab</h3><p>15-tissue platform model (Shah &amp; Betts architecture) in rxode2. Bone antibody biodistribution coefficient of 5.70% against a 7.27% benchmark, within the 2-fold accuracy band; the remaining gap is traced to FcRn kinetics. <a href="https://github.com/jyotheeshwarakshay-ux/denosumab-mpbpk">denosumab-mpbpk</a> · <a href="https://doi.org/10.5281/zenodo.23347217">doi:10.5281/zenodo.23347217</a></p></article>
+<article><h3>RANKL–OPG bone-remodelling QSP model</h3><p>Simulates the effect of denosumab on bone remodelling in a virtual population, driven by the denosumab PK model from the TMDD study. <a href="https://github.com/jyotheeshwarakshay-ux/rankl-opg-qsp">rankl-opg-qsp</a> · <a href="https://doi.org/10.5281/zenodo.23347131">doi:10.5281/zenodo.23347131</a></p></article>
+<article><h3>Nirsevimab mPBPK–QSSA-TMDD model for Indian infants</h3><p>Simulates weight-banded nirsevimab dosing in virtual Indian infants who grow along Indian Academy of Pediatrics growth charts. <a href="https://github.com/jyotheeshwarakshay-ux/Nirsevimab-India-mPBPK">Nirsevimab-India-mPBPK</a> · <a href="https://doi.org/10.5281/zenodo.23347537">doi:10.5281/zenodo.23347537</a></p></article>
+<article><h3>Theophylline population PK</h3><p>A K<sub>a</sub> identifiability problem diagnosed and fixed between v1 and v2. <a href="https://github.com/jyotheeshwarakshay-ux/Theophylline-popPK">Theophylline-popPK</a> · <a href="https://doi.org/10.5281/zenodo.23346705">doi:10.5281/zenodo.23346705</a></p></article>
+
+<h2>Technical skills</h2>
+<p><b>Modelling:</b> NLME population PK, QSS/full TMDD, minimal and whole-body PBPK, QSP, simulation–estimation, profile likelihood, optimal design (PopED, in progress)</p>
+<p><b>Software:</b> R (rxode2, nlmixr2), Pumas/Julia (introductory), Git/GitHub</p>
+<p><b>Estimation:</b> SAEM, FOCEi</p>
+
+<h2>Professional activity</h2>
+<p>Selected for Round 2, ICoP India 2027 Pharmacometrics Hackathon (SOPHAS)</p>
+</body>
+</html>
