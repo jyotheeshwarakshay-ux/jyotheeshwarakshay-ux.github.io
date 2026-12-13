@@ -88,10 +88,10 @@
       <dl>
         <dt>Question</dt><dd>Can K<sub>ss</sub> be reliably estimated from typical clinical PK data?</dd>
         <dt>Method</dt><dd>Population QSS-TMDD model, simulation–estimation with SAEM and FOCEi, profile likelihood.</dd>
-        <dt>Result</dt><dd>Estimation is fragile, and identifiability depends on the dataset and sample size. Source work for the submitted manuscript.</dd>
+        <dt>Result</dt><dd>K<sub>ss</sub> is practically non-identifiable at 30 subjects under both SAEM and FOCEi (RSD 58.9% and 42.0%); a separate 80-subject arm brought it within criteria under SAEM, from true-value starts. Source work for the preprint.</dd>
         <dt>Tools</dt><dd>R, rxode2, nlmixr2</dd>
       </dl>
-      <p class="links"><a href="https://github.com/jyotheeshwarakshay-ux/denosumab-tmdd-qss">denosumab-tmdd-qss ›</a> <span>Software: <a href="https://doi.org/10.5281/zenodo.23347032">doi:10.5281/zenodo.23347032</a></span></p>
+      <p class="links"><a href="https://doi.org/10.5281/zenodo.23761636">Paper’s code: doi:10.5281/zenodo.23761636 ›</a> <span>Earlier development version: <a href="https://github.com/jyotheeshwarakshay-ux/denosumab-tmdd-qss">denosumab-tmdd-qss</a> · <a href="https://doi.org/10.5281/zenodo.23347032">doi:10.5281/zenodo.23347032</a></span></p>
     </article>
     <article class="card">
       <h3>2. TMDD approximation comparison</h3>
@@ -116,6 +116,7 @@
     <article class="card">
       <h3>4. RANKL–OPG bone-remodelling QSP model</h3>
       <p>Simulates the effect of denosumab on bone remodelling in a virtual population, driven by the denosumab PK model from the TMDD study.</p>
+      <p><strong>Known PK error in the current code; corrected re-run in progress.</strong></p>
       <dl><dt>Tools</dt><dd>R, rxode2</dd></dl>
       <p class="links"><a href="https://github.com/jyotheeshwarakshay-ux/rankl-opg-qsp">rankl-opg-qsp ›</a> <span>Software: <a href="https://doi.org/10.5281/zenodo.23347131">doi:10.5281/zenodo.23347131</a></span></p>
     </article>
