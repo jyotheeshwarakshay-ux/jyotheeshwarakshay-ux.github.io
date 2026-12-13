@@ -2,4 +2,4 @@
 
 Source of https://jyotheeshwarakshay-ux.github.io/
 
-Plain HTML and CSS, no build step. `CV.pdf` is printed from `cv.html`.
+Plain HTML, CSS and a little JavaScript, no build step. 3D figures use Three.js (MIT). `CV.pdf` is printed from `cv.html`.

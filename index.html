@@ -6,7 +6,8 @@
 <title>Jyotheeshwar Akshay Ravikumar — Pharmacometrics &amp; QSP</title>
 <meta name="description" content="Jyotheeshwar Akshay Ravikumar, Pharm.D. candidate (graduating Aug 2027). Target-mediated drug disposition, parameter identifiability, model-informed trial design.">
 <link rel="icon" href="data:,">
-<link rel="stylesheet" href="style.css?v=3">
+<link rel="stylesheet" href="style.css?v=4">
+<script src="site.js?v=1" defer></script>
 </head>
 <body>
 
@@ -45,6 +46,25 @@
   <p class="lede">I build and stress-test mechanistic pharmacokinetic models of monoclonal antibodies, with a focus on target-mediated drug disposition (TMDD). My current work asks when the parameters in these models can actually be estimated from clinical data, and which measurements and study designs would make them estimable. My main line of work follows one compound, denosumab, from a quasi-steady-state TMDD population model, through a whole-body PBPK model, to a RANKL–OPG bone-remodelling QSP model. I come to modelling from clinical pharmacy, through hospital rotations in General Medicine and inpatient pharmacovigilance.</p>
 </section>
 
+<section id="highlights" class="wrap">
+  <h2>Key results</h2>
+  <p class="note">From the preprint: simulated data, not yet peer-reviewed.</p>
+  <div class="stats">
+    <article class="stat">
+      <p class="num">28% vs 1.5%</p>
+      <p>An estimated K<sub>ss</sub> in place of the true value moves predicted free target by 24.8–28.0%, but drug concentration by only 1.4–1.5%.</p>
+    </article>
+    <article class="stat">
+      <p class="num">58.9% · 42.0%</p>
+      <p>Relative standard deviation of K<sub>ss</sub> under SAEM and FOCEi. It fails the prespecified precision criterion under both.</p>
+    </article>
+    <article class="stat">
+      <p class="num">3.7–4.4×</p>
+      <p>How far the single-fit standard error understates the observed spread of K<sub>ss</sub>.</p>
+    </article>
+  </div>
+</section>
+
 <section id="publications" class="wrap">
   <h2>Publications &amp; manuscripts</h2>
   <article class="paper">
@@ -67,7 +87,7 @@
       <h3>1. K<sub>ss</sub> identifiability in a QSS-TMDD denosumab model</h3>
       <dl>
         <dt>Question</dt><dd>Can K<sub>ss</sub> be reliably estimated from typical clinical PK data?</dd>
-        <dt>Method</dt><dd>Population QSS-TMDD model, simulation–estimation with SAEM, profile likelihood.</dd>
+        <dt>Method</dt><dd>Population QSS-TMDD model, simulation–estimation with SAEM and FOCEi, profile likelihood.</dd>
         <dt>Result</dt><dd>Estimation is fragile, and identifiability depends on the dataset and sample size. Source work for the submitted manuscript.</dd>
         <dt>Tools</dt><dd>R, rxode2, nlmixr2</dd>
       </dl>
@@ -105,6 +125,23 @@
       <dl><dt>Tools</dt><dd>R, nlmixr2</dd></dl>
       <p class="links"><a href="https://github.com/jyotheeshwarakshay-ux/Theophylline-popPK">Theophylline-popPK ›</a> <span>Software: <a href="https://doi.org/10.5281/zenodo.23346705">doi:10.5281/zenodo.23346705</a></span></p>
     </article>
+  </div>
+</section>
+
+<section id="closer" class="wrap">
+  <h2>Closer look</h2>
+  <p class="note">Schematic illustrations, not study data.</p>
+  <div class="stills">
+    <figure><img src="img/closer/kss.jpg" alt="A likelihood surface with a long flat valley" width="800" height="560"><figcaption>Identifiability</figcaption></figure>
+    <figure><img src="img/closer/approx.jpg" alt="Three concentration curves: full TMDD, QSS and Michaelis–Menten" width="800" height="560"><figcaption>TMDD approximations</figcaption></figure>
+    <figure><img src="img/closer/pbpk.jpg" alt="Blood connected to tissue compartments" width="800" height="560"><figcaption>Whole-body PBPK</figcaption></figure>
+    <figure><img src="img/closer/bone.jpg" alt="Bone cells, RANKL and denosumab" width="800" height="560"><figcaption>Bone QSP</figcaption></figure>
+    <figure><img src="img/closer/vpc.jpg" alt="Concentration points scattered around model curves" width="800" height="560"><figcaption>Population PK</figcaption></figure>
+  </div>
+  <div class="viewer" hidden>
+    <div role="tablist" aria-label="Choose a model"></div>
+    <canvas role="img" aria-label="Rotatable three-dimensional schematic of the selected model"></canvas>
+    <p class="hint">Drag to turn.</p>
   </div>
 </section>
 
