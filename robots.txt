@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://jyotheeshwarakshay-ux.github.io/sitemap.xml
